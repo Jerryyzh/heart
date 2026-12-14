@@ -8,7 +8,7 @@ try:
 except FileNotFoundError:
     model = None
 
-st.set_page_config(page_title="Heart appi", page_icon="💙", layout="centered")
+st.set_page_config(page_title="Sydän appi", page_icon="💙", layout="centered")
 
 st.markdown("""
 <style>
