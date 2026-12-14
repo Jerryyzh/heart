@@ -37,7 +37,7 @@ h1.heart-title {display:flex;align-items:center;gap:12px;font:700 2.1rem/1.25 sy
     outline:2px solid #2362df;outline-offset:2px}
 @media(max-width:680px){.st-key-patient{padding:16px}.block-container{padding-inline:4%}}
 </style>
-<h1 class="heart-title"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44"><path fill="#205bd5" d="M22 40C18 36 1 25 1 14 1 3 14-1 22 9 30-1 43 3 43 14 43 25 26 37 22 40Z"/><path d="M3 20h10l4-8 6 17 4-12 3 5h10" stroke="white" fill="none" stroke-width="2.6" stroke-linejoin="round"/></svg>Heart appi</h1>
+<h1 class="heart-title"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44"><path fill="#205bd5" d="M22 40C18 36 1 25 1 14 1 3 14-1 22 9 30-1 43 3 43 14 43 25 26 37 22 40Z"/><path d="M3 20h10l4-8 6 17 4-12 3 5h10" stroke="white" fill="none" stroke-width="2.6" stroke-linejoin="round"/></svg>Sydän appi</h1>
 <div class="intro">Enter the patient characteristics below to obtain a model-estimated probability of heart disease.</div>
 <div class="notice"><span aria-hidden="true">⚠</span><div><strong>Educational project only.</strong>
 This model is not a diagnostic tool and must not be used to make medical decisions.</div></div>
